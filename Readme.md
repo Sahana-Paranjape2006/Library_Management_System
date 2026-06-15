@@ -1,6 +1,6 @@
-### Library Management System
+# Library Management System
 
-# Overview
+## Overview
 
 The Library Management System is a desktop-based application developed using Python, Tkinter, and SQLite. The system automates library operations such as user registration, authentication, book management, borrowing, returning, fine calculation, and borrower tracking.
 
@@ -10,14 +10,14 @@ The project demonstrates the practical implementation of Python programming, Obj
 
 ## Features
 
-# User Authentication
+### User Authentication
 
 - User Registration
 - User Login
 - Admin and Student Roles
 - Secure Account Management
 
-# Book Management
+### Book Management
 
 - Add Books
 - View Books
@@ -25,30 +25,30 @@ The project demonstrates the practical implementation of Python programming, Obj
 - Delete Books
 - Inventory Tracking
 
-# Library Operations
+### Library Operations
 
 - Issue Books
 - Return Books
 - Due Date Management
 - Fine Calculation for Late Returns
 
-# Borrower Management
+### Borrower Management
 
 - View Borrowers
 - Track Issued Books
 - Return Date Monitoring
 
-# Data Structures
+### Data Structures
 
 - Stack for Recently Viewed Books
 - Queue for Waiting List
 
-# File Handling
+### File Handling
 
 - Activity Logging
 - Issue and Return History
 
-# GUI Features
+### GUI Features
 
 - Login Screen
 - Registration Screen
@@ -113,7 +113,7 @@ LibraryManagementSystem/
 
 ## Database Tables
 
-# Users
+### Users
 
 Stores user credentials and roles.
 
@@ -124,7 +124,7 @@ Fields:
 - password
 - role
 
-# Books
+### Books
 
 Stores book information.
 
@@ -135,7 +135,7 @@ Fields:
 - author
 - quantity
 
-# Issued Books
+### Issued Books
 
 Stores borrowing records.
 
@@ -151,20 +151,20 @@ Fields:
 
 ## Workflow
 
-# Registration
+### Registration
 
 1. User opens the application.
 2. User selects Register.
 3. User enters username, password, and role.
 4. Account is created successfully.
 
-# Login
+### Login
 
 1. User enters credentials.
 2. System verifies user information.
 3. Dashboard is displayed.
 
-# Dashboard Operations
+### Dashboard Operations
 
 - Add Book
 - View Books
@@ -178,7 +178,7 @@ Fields:
 
 ## Concepts Implemented
 
-# Python
+### Python
 
 - Functions
 - Modules
@@ -186,24 +186,24 @@ Fields:
 - File Handling
 - Modular Programming
 
-# Object-Oriented Programming
+### Object-Oriented Programming
 
 - Encapsulation
 - Modular Design
 
-# DBMS
+### DBMS
 
 - CRUD Operations
 - Database Connectivity
 - SQL Queries
 - Relational Tables
 
-# Data Structures
+### Data Structures
 
 - Stack
 - Queue
 
-# Software Engineering
+### Software Engineering
 
 - Authentication System
 - Logging Mechanism
@@ -212,7 +212,7 @@ Fields:
 
 ---
 
-# How to Run
+## How to Run
 
 1. Open the project in VS Code.
 
